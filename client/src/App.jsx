@@ -43,7 +43,7 @@ function App() {
   if (loadingUser) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-ye-sky-dark text-gray-200">
-        <div className="animate-pulse text-lg">Loading YeSelam AI...</div>
+        <div className="animate-pulse text-lg">Loading Nexora AI...</div>
       </div>
     );
   }
@@ -53,26 +53,24 @@ function App() {
       <div className="min-h-screen bg-ye-sky-dark flex items-center justify-center px-4">
         <div className="w-full max-w-md bg-ye-sky-soft/80 backdrop-blur rounded-2xl shadow-xl p-8 border border-slate-700">
           <h1 className="text-2xl font-semibold text-white text-center mb-6">
-            YeSelam AI
+            Nexora AI
           </h1>
           <div className="flex justify-center mb-4 space-x-2">
             <button
               onClick={() => setAuthMode("login")}
-              className={`px-4 py-2 rounded-full text-sm ${
-                authMode === "login"
+              className={`px-4 py-2 rounded-full text-sm ${authMode === "login"
                   ? "bg-ye-teal text-slate-900 font-semibold"
                   : "bg-slate-800 text-slate-300"
-              }`}
+                }`}
             >
               Login
             </button>
             <button
               onClick={() => setAuthMode("register")}
-              className={`px-4 py-2 rounded-full text-sm ${
-                authMode === "register"
+              className={`px-4 py-2 rounded-full text-sm ${authMode === "register"
                   ? "bg-ye-teal text-slate-900 font-semibold"
                   : "bg-slate-800 text-slate-300"
-              }`}
+                }`}
             >
               Register
             </button>
@@ -97,7 +95,7 @@ function App() {
             </div>
             <div>
               <div className="font-semibold text-white tracking-tight">
-                YeSelam AI
+                Nexora AI
               </div>
               <div className="text-xs text-slate-400">
                 Addis Insight for your docs
@@ -127,10 +125,10 @@ function App() {
         <section id="about" className="grid md:grid-cols-3 gap-6 items-stretch">
           <div className="md:col-span-2 bg-slate-900/50 rounded-2xl border border-slate-800/80 p-6 shadow-lg">
             <h2 className="text-lg font-semibold mb-2 text-white">
-              What is YeSelam AI?
+              What is Nexora AI?
             </h2>
             <p className="text-sm text-slate-300 leading-relaxed">
-              YeSelam AI is a focused assistant for your own knowledge,
+              Nexora AI is a focused assistant for your own knowledge,
               blending uploaded files and curated website content into one
               calm, trustworthy chat experience. It speaks with clarity, keeps
               answers grounded in your data, and remembers your conversations
@@ -172,7 +170,7 @@ function App() {
         </section>
 
         <footer className="pt-6 pb-10 text-xs text-slate-500 text-center">
-          YeSelam AI • Crafted for focused, grounded answers.
+          Nexora AI • Crafted for focused, grounded answers.
         </footer>
       </main>
     </div>

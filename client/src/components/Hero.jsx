@@ -17,7 +17,7 @@ function Hero() {
               focused assistant.
             </h1>
             <p className="text-sm text-slate-200/90 max-w-lg mb-5">
-              YeSelam AI is a small, trustworthy chatbot for teams that want
+              Nexora AI is a small, trustworthy chatbot for teams that want
               Ethiopian context without the noise. It reads your text files and
               site content, then answers only from what it knows.
             </p>

@@ -54,7 +54,7 @@ function LoginForm({ onLoggedIn }) {
         disabled={loading}
         className="w-full mt-2 inline-flex justify-center items-center px-3 py-2 rounded-lg text-sm font-medium bg-ye-teal text-slate-900 hover:bg-ye-teal-soft disabled:opacity-60 transition"
       >
-        {loading ? "Entering..." : "Login to YeSelam AI"}
+        {loading ? "Entering..." : "Login to Nexora AI"}
       </button>
     </form>
   );
