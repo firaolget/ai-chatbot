@@ -36,8 +36,10 @@ export async function getEmbedding(text) {
 
   // Use the official SDK for embeddings
   const resp = await openrouterClient.embeddings.generate({
-    model: embeddingModel,
-    input: text,
+    requestBody: {
+      model: embeddingModel,
+      input: text,
+    }
   });
 
   const vector = resp.data?.[0]?.embedding;
@@ -79,7 +81,7 @@ export async function generateAnswer({ question, contextText, chatHistory }) {
   messages.push({ role: "user", content: question });
 
   // Use the official SDK for chat (non-streaming; simpler for this app)
-  const resp = await openrouterClient.chat.completions.create({
+  const resp = await openrouterClient.chat.completions.generate({
     model: chatModel,
     messages,
     temperature: 0.3,
