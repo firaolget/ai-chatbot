@@ -1,6 +1,10 @@
 import axios from "axios";
 import { OpenRouter } from "@openrouter/sdk";
 
+import dotenv from "dotenv";
+dotenv.config();
+
+
 // Generic OpenAI-compatible config (defaults wired for OpenRouter)
 const baseUrl = process.env.LLM_BASE_URL || process.env.OPENROUTER_BASE_URL || "https://openrouter.ai/api/v1";
 const apiKey = process.env.OPENROUTER_API_KEY;
