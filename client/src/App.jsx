@@ -55,7 +55,7 @@ function App() {
           <h1 className="text-2xl font-semibold text-white text-center mb-6">
             YeSelam AI
           </h1>
-          <div className="flex justify-center mb 4 space-x-2">
+          <div className="flex justify-center mb-4 space-x-2">
             <button
               onClick={() => setAuthMode("login")}
               className={`px-4 py-2 rounded-full text-sm ${

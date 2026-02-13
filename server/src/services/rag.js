@@ -25,13 +25,27 @@ export async function embedAndChunkDocument({ documentId, text, sourceType }) {
 
   let start = 0;
   let index = 0;
-  while (start < text.length) {
-    const end = Math.min(start + maxChunkSize, text.length);
+  const totalLength = text.length;
+
+  if (totalLength === 0) {
+    return;
+  }
+
+  while (start < totalLength) {
+    const end = Math.min(start + maxChunkSize, totalLength);
     const chunkText = text.slice(start, end);
     chunks.push({ index, text: chunkText });
     index += 1;
+
+    if (end === totalLength) {
+      break; // reached the end; avoid infinite loop for short texts
+    }
+
     start = end - overlap;
     if (start < 0) start = 0;
+    if (start >= totalLength) {
+      break;
+    }
   }
 
   for (const c of chunks) {
